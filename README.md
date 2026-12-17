@@ -6,6 +6,23 @@ This project explores and visualizes the classic **Seaborn Tips** dataset (`244`
 ## Objective
 Create professional, informative, and honest visualizations using Python, Pandas, Matplotlib, and Seaborn to answer four core exploratory research questions and synthesize the results in a combined 2x2 overview dashboard and an executed Jupyter Notebook report.
 
+## 📊 Project Dashboard Preview
+
+![Restaurant Tips Overview Dashboard](outputs/tips_overview.png)
+
+This 2x2 overview dashboard (`outputs/tips_overview.png`) combines four complementary visualizations to provide an at-a-glance summary of restaurant billing and tipping behavior:
+- **Bill Distribution Histogram** — shows the right-skewed distribution of total bills (`$17.80` median, `$19.79` mean).
+- **Tips by Day Box Plot** — compares daily tip medians, interquartile spreads, and high-tip outliers across Thursday–Sunday.
+- **Bill vs Tip Scatter Plot** — illustrates the positive linear relationship between total bill and tip amount across Lunch and Dinner.
+- **Correlation Heatmap** — quantifies pairwise Pearson correlations across `total_bill`, `tip`, and party `size`.
+
+### Individual Charts
+- [Bill Distribution Histogram](outputs/charts/01_bill_distribution_histogram.png) (`outputs/charts/01_bill_distribution_histogram.png`)
+- [Tips by Day Box Plot](outputs/charts/02_tips_by_day_boxplot.png) (`outputs/charts/02_tips_by_day_boxplot.png`)
+- [Bill vs Tip Scatter Plot](outputs/charts/03_bill_vs_tip_scatterplot.png) (`outputs/charts/03_bill_vs_tip_scatterplot.png`)
+- [Correlation Heatmap](outputs/charts/04_correlation_heatmap.png) (`outputs/charts/04_correlation_heatmap.png`)
+- [Average Tip by Day Bar Chart](outputs/charts/05_average_tip_by_day.png) (`outputs/charts/05_average_tip_by_day.png`)
+
 ## Dataset Description
 - **Source:** Built-in Seaborn `tips` dataset (`sns.load_dataset("tips")`), saved locally to `data/tips.csv`.
 - **Shape:** `244` rows x `7` columns.
